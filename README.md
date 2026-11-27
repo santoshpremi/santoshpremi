@@ -3,7 +3,7 @@
 Currently researching  Computer Vision and  Neural network GPT.
 
 - 💻 Stack:  Machine Learning · Deep Learning · Python · React · Docker · AWS
-- 🌐 [premiadhikari.com](https://www.premiadhikari.com)
+- 🌐 [santoshpremiadhikari.com.np](https://santoshpremiadhikari.com.np/)
 - 💼 [LinkedIn](https://www.linkedin.com/in/santosh-premi-adhikari-2407a6209)
 
 ### 
